@@ -1,4 +1,4 @@
-# Licenses
+## Licenses
 
 *Content* managed by the service and submitted more recently
 is accepted and released under the

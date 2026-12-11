@@ -1,4 +1,4 @@
-version: 2.1
+                version: 2.1
 # This CircleCI config.yml file uses PINNED dependencies as required by
 # OpenSSF Scorecard. Every "image:" below is written as
 #     repository:tag@sha256:digest
